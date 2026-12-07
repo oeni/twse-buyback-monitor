@@ -102,3 +102,4 @@
 2026-12-03T12:32:06    anomaly MOPS 資料中有 2 筆案件消失（sii/3999, otc/1586）；歷史案件正常不應消失。
 2026-12-04T18:58:56 OK new=4 changed=2 removed=2 ANOMALY=1
 2026-12-04T18:58:56    anomaly MOPS 資料中有 2 筆案件消失（sii/6918, otc/6570）；歷史案件正常不應消失。
+2026-12-07T23:46:39 OK new=4 changed=3
