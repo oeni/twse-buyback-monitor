@@ -106,3 +106,5 @@
 2026-12-08T21:54:51 OK new=3 changed=3
 2026-12-10T00:50:45 OK new=2 changed=1
 2026-12-11T03:26:59 OK new=1 changed=3
+2026-12-12T03:16:08 OK new=2 changed=0 removed=1 ANOMALY=1
+2026-12-12T03:16:08    anomaly MOPS 資料中有 1 筆案件消失（otc/4109）；歷史案件正常不應消失。
